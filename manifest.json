@@ -1,10 +1,17 @@
 {
   "manifest_version": 3,
-  "name": "product mode",
+  "name": "Fullscreen Mode",
   "version": "1.0",
   "description": "Full screen page view with lazy reload. Chrome fullscreen extension for distraction-free browsing.",
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
   "action": {
-    "default_popup": "popup.html"
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icons/icon48.png"
+    }
   },
   "background": {
     "service_worker": "background.js"
