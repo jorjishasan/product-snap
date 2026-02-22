@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Fullscreen Mode",
+  "name": "product snap",
   "version": "1.0",
   "description": "Full screen page view with lazy reload. Chrome fullscreen extension for distraction-free browsing.",
   "icons": {
