@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "product mode",
   "version": "1.0",
-  "description": "Fullscreen with lazy frameloads",
+  "description": "Full screen page view with lazy reload. Chrome fullscreen extension for distraction-free browsing.",
   "action": {
     "default_popup": "popup.html"
   },
